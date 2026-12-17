@@ -1,0 +1,16 @@
+.app-container {
+  display: flex;
+  min-height: 100vh;
+}
+
+.main-content {
+  flex: 1;
+  padding: 40px;
+  background-color: #f5f6fa;
+}
+
+.main-content h1{
+  color: #202938;
+  margin-bottom: 10px;
+}
+

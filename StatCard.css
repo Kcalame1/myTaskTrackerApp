@@ -1,0 +1,37 @@
+
+
+.stat-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: #ffffff;
+    color: #202938;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: left;
+    flex: 1;
+    min-width: 180px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    border: 1px solid #e8ebf0;
+    transition: all 0.3s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.stat-title {
+    font-size: 15px;
+    font-weight: bold;
+    color: #929cac;
+    margin-bottom: 12px;
+}
+
+.stat-card p {
+    font-size: 32px;
+    font-weight: bold;
+    color: #202938;
+    margin: 0;
+}
+
